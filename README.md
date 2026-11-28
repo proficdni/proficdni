@@ -21,7 +21,7 @@
 
 *Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space.*
 
-**Do not try to befriend me. I don't want to make long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends.**
+**Do not try to befriend me unless I take that step. I don't want to make many long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends due to personal issues.**
 
 ---
 
