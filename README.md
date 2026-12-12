@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img width="150" height="70" src="https://64.media.tumblr.com/3bcb6973ad047ba1e2e704d1ed57d23e/f4ff866c49fb21c0-58/s100x200/600118358a9690a624af5340f4668d983b75468e.gifv">
+  <img width="50" height="30" src="https://64.media.tumblr.com/3bcb6973ad047ba1e2e704d1ed57d23e/f4ff866c49fb21c0-58/s100x200/600118358a9690a624af5340f4668d983b75468e.gifv">
 </p>
 
 <p align="center">
