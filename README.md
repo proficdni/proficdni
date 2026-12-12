@@ -1,32 +1,42 @@
-<sup>☆ P.S if this github is on my pony then mdni.</sup>
-
-<details>
-
-<summary>click for pt interaction statuses. :</summary>
-
-🟢/Online : Interactions encouraged, prob in a good mood. More likely ontab. (rarely and mostly never used)
-
-🌙/Away : Interactions are okay encouraged, but w2i pref. Likely offtab or busy.
-
-❔/Looking for Chat : Interactions even more encouraged, talk to me. also rarely used.
-
-🔴/busy : Either just don't interact or interact with extra caution and care, likely cranky, upset, moody, severely unstable etc etc. Or i'm just with a friend and prefer minimilised interactions. You will notice if I'm in a good mood or not.
-</details>
+<p align="center">
+  <sub>🪳 <b>Cj</b>, <b>Jelly</b>, <b>Roach</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
+</p>
 
 
-![](https://i.pinimg.com/1200x/cf/e8/d5/cfe8d5b9e95761346cd240e6da0333e1.jpg)
-# 🫁 **Cj**, **Jelly**, **Ghost**, **Finn** or Toby/Tobias. ☆
+<p align="center">
+    <a href="https://rentry.co/tobyfishdnilist">
+      <sub>Click for dni list.</sub>
+        </a>
+</p>
 
-**ALWAYS** interact with caution or even extreme caution. I am severely mentally unstable. I block very freely aswell, though unless you fall under DNI list i'll only hide you. If i have you hidden, don't try to seek out why. **I block and hide VERY freely, whether you're on my dni list or not.**
+<p align="center">
+  <img width="150" height="70" src="https://64.media.tumblr.com/3bcb6973ad047ba1e2e704d1ed57d23e/f4ff866c49fb21c0-58/s100x200/600118358a9690a624af5340f4668d983b75468e.gifv">
+</p>
 
-*Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space.*
-
-**Do not try to befriend me unless I take that step. I don't want to make many long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends due to personal issues.**
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img width="250" src="https://spotify-github-profile.kittinanx.com/api/view?uid=2mmfy9kwnek0iv0ercr8uqq6m&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=610d0d">
+  </a>
+</p>
 
 ---
+> [!CAUTION]
+> Read before interaction.
 
-[Click for dni list](https://rentry.co/tobyfishdnilist)
+<p align="center">
+<sub><b>ALWAYS</b> <small>interact with caution or even extreme caution. I am severely mentally unstable. I block very freely aswell, though unless you fall under DNI list i'll only hide you. If i have you hidden, don't try to seek out why.</small> <b>I block and hide VERY freely, whether you're on my dni list or not.</b></sub>
+</p>
 
-👥
+<p align="center">
+  <img height="50" src="https://64.media.tumblr.com/bcf41583a1187f191f6eed0d9e8069f1/8680f2784c87222c-a8/s100x200/237ec301a4361393c34d3aa23a3c7d4bbd9be941.gifv">
+</p>
 
-<sup>Taking inspo or copying from my skins is not appreciated. Be creative, be original. ASK first if you want to take inspo. (whispers preferably, that way i'll see it once i tab on)</sup>
+<p align="center">
+<sub><i>Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space.</sub></i>
+</p>
+
+ㅤ
+
+<p align="center">
+<sub><b>Do not try to befriend me unless I take that step. I don't want to make many long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends due to personal issues.</b></sub>
+</p>
