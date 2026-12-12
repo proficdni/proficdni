@@ -23,9 +23,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img height="50" src="https://64.media.tumblr.com/bcf41583a1187f191f6eed0d9e8069f1/8680f2784c87222c-a8/s100x200/237ec301a4361393c34d3aa23a3c7d4bbd9be941.gifv">
-</p>
 
 ---
 
