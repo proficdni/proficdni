@@ -1,5 +1,9 @@
 <p align="center">
-  <sub>🪳 <b>Cj</b>, <b>Jelly</b>, <b>Roach</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
+  <img width="150" height="80" src="https://64.media.tumblr.com/4bd088974f899014b68ff7ba6df9f6d7/118e6e770743f517-0f/s250x400/1cae676aebcb88b3c021232318727b9176f660fd.pnj">
+</p>
+
+<p align="center">
+  🪳 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <ins><b>Roach</b></ins>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
 </p>
 
 
@@ -19,24 +23,20 @@
   </a>
 </p>
 
----
-> [!CAUTION]
-> Read before interaction.
-
-<p align="center">
-<sub><b>ALWAYS</b> <small>interact with caution or even extreme caution. I am severely mentally unstable. I block very freely aswell, though unless you fall under DNI list i'll only hide you. If i have you hidden, don't try to seek out why.</small> <b>I block and hide VERY freely, whether you're on my dni list or not.</b></sub>
-</p>
-
 <p align="center">
   <img height="50" src="https://64.media.tumblr.com/bcf41583a1187f191f6eed0d9e8069f1/8680f2784c87222c-a8/s100x200/237ec301a4361393c34d3aa23a3c7d4bbd9be941.gifv">
 </p>
 
-<p align="center">
+---
+
+> [!CAUTION]
+> Unfold and read before interaction.
+
+<details align="center"><summary>Precautions + Behaviours.</summary>
+<sub><b>ALWAYS</b> <small>interact with caution or even extreme caution. I am severely mentally unstable. I block very freely aswell, though unless you fall under DNI list i'll only hide you. If i have you hidden, don't try to seek out why.</small> <b>I block and hide VERY freely, whether you're on my dni list or not.</b></sub>
+</p>
+
 <sub><i>Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space.</sub></i>
-</p>
 
-ㅤ
-
-<p align="center">
 <sub><b>Do not try to befriend me unless I take that step. I don't want to make many long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends due to personal issues.</b></sub>
-</p>
+</summary>
