@@ -8,9 +8,7 @@
 
 
 <p align="center">
-    <a href="https://rentry.co/tobyfishdnilist">
-      <sub>Click for dni list.</sub>
-        </a>
+    <a href="https://rentry.co/tobyfishdnilist"><sub>Click for dni list.</sub></a>⠀ <a href="https://pronouns.cc/@tobyfish"><sub>Click for Prns.cc.</sub></a>
 </p>
 
 <p align="center">
