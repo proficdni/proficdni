@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img width="250" src="https://spotify-github-profile.kittinanx.com/api/view?uid=2mmfy9kwnek0iv0ercr8uqq6m&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=610d0d">
+    <img width="200" src="https://spotify-github-profile.kittinanx.com/api/view?uid=2mmfy9kwnek0iv0ercr8uqq6m&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=610d0d">
   </a>
 </p>
 
