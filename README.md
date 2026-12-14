@@ -31,7 +31,7 @@
 <sub><b>ALWAYS</b> <small>interact with caution or even extreme caution. I am severely mentally unstable. I block very freely aswell, though unless you fall under DNI list i'll only hide you. If i have you hidden, don't try to seek out why.</small> <b>I block and hide VERY freely, whether you're on my dni list or not.</b></sub>
 </p>
 
-<sub><i>Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space.</sub></i>
+<sub><i>Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space. So w2i is preferred.</sub></i>
 
 <sub><b>Do not try to befriend me unless I take that step. I don't want to make many long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends due to personal issues.</b></sub>
 </summary>
