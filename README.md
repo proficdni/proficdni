@@ -28,10 +28,11 @@ $$\color{#ff0019}{\text{I'm prone to paranoia and depressive/aggressive episodes
 > Unfold and read before interaction.
 
 <details align="center"><summary>Precautions + Behaviours.</summary>
-<sub><b>ALWAYS</b> <small>interact with caution or even extreme caution. I am severely mentally unstable. I block very freely aswell, though unless you fall under DNI list i'll only hide you. If i have you hidden, don't try to seek out why.</small> <b>I block and hide VERY freely, whether you're on my dni list or not.</b></sub>
-</p>
+<sub><b>ALWAYS</b> interact with caution or even extreme caution. I am severely mentally unwell and have lots going on in my life. I block & hide very freely aswell. If i have you hidden, don't try to seek out why. Don't try to send someone to ask why either because that'll only lead to your buddy being blocked too. <b>I block and hide VERY freely, whether you're on my dni list or not.</b></sub></p>
 
-<sub><i>Sometimes I'll turn my public chat off, I'll often go on offline mode and sometimes go on other servers. This is to protect my space. So w2i is preferred.</sub></i>
 
-<sub><b>Do not try to befriend me unless I take that step. I don't want to make many long-term friends. I'm not stable, energetic or interested enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk to non-friends due to personal issues.</b></sub>
+<sub><i>Sometimes I'll turn my public chat off, I may go on offline mode and sometimes even get on other non English-speaking servers. This is to protect my space.</sub></i>
+
+
+<sub><b>Kindly do not try to advance to befriend me unless I take that step. If we've talked and you ask, I most likely will say no unless I feel we click. Don't take it personally. I just can't make many long-term friends at the moment. I'm not stable, energetic enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk a lot to non-friends due to current personal issues.</b></sub>
 </summary>
