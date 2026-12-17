@@ -1,9 +1,5 @@
 <p align="center">
-  <img width="150" height="80" src="https://64.media.tumblr.com/4bd088974f899014b68ff7ba6df9f6d7/118e6e770743f517-0f/s250x400/1cae676aebcb88b3c021232318727b9176f660fd.pnj">
-</p>
-
-<p align="center">
-  🪳 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <ins><b>Roach</b></ins>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
+  🪳 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
 </p>
 
 
