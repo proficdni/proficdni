@@ -1,7 +1,13 @@
 <p align="center">
-  🪳 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
+ 🐾 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
 </p>
 
+<details>
+  <summary>🦕 click to see a little cutie patootie</summary>
+  <br>
+  <img width="200" src="https://cdn.sanity.io/images/r19ry25y/production/80f2548bc78ddc787cb3f6761dd4919af9aafa11-1440x1440.png?w=1440&h=1440&dl=accurate-image-of-Brachiosaurus-dinosaur&or=0&q=71&fit=crop&auto=format" /><br>
+  <sub>ohhhhhhhhhhh hello little guy. you are so cute. oawhh i love you hello cutie awwwwwww</sub>
+</details>
 
 <p align="center">
     <a href="https://rentry.co/tobyfishdnilist"><sub>Click for dni list.</sub></a>⠀ <a href="https://pronouns.cc/@tobyfish"><sub>Click for Prns.cc.</sub></a>
@@ -17,7 +23,7 @@ $$\color{#ff0019}{\text{I'm prone to paranoia and depressive/aggressive episodes
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
-    <img width="200" src="https://spotify-github-profile.kittinanx.com/api/view?uid=2mmfy9kwnek0iv0ercr8uqq6m&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=610d0d">
+    <img width="200" src="https://spotify-github-profile.kittinanx.com/api/view?uid=2mmfy9kwnek0iv0ercr8uqq6m&cover_image=true&theme=default&show_offline=true&background_color=0000000&interchange=true&profanity=false&hide_remaster=false&bar_color=363636">
   </a>
 </p>
 
