@@ -34,5 +34,5 @@ $$\color{#ff0019}{\text{I'm prone to paranoia and depressive/aggressive episodes
 <sub><i>Sometimes I'll turn my public chat off, I may go on offline mode and sometimes even get on other non English-speaking servers. This is to protect my space.</sub></i>
 
 
-<sub><b>Kindly do not try to advance to befriend me unless I take that step. If we've talked and you ask, I most likely will say no unless I feel we click. Don't take it personally. I just can't make many long-term friends at the moment. I'm not stable, energetic enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk a lot to non-friends due to current personal issues.</b></sub>
+<sub><b>Kindly do not try to advance to befriend me. If we've talked and you ask, I most likely will say no unless I feel we click. Don't take it personally. I just don't make any friends. I'm content with how my social circle is. Either way I'm not stable, energetic enough to make and hold bonds between me and others. I'M FINE WITH C+H, I just don't like to talk a lot due to current personal issues.</b></sub>
 </summary>
