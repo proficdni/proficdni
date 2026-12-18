@@ -1,8 +1,4 @@
 <p align="center">
-  <a href="https://colormytree.me/2026/01MA3H7NEVF9Y3GXAT2G2YPCJ2"><sub>Colour my tree, mayhaps?</sub></a>
-  </p>
-
-<p align="center">
   🪳 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
 </p>
 
