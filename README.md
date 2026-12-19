@@ -40,7 +40,7 @@ $$\color{#ff0019}{\text{I'm prone to paranoia and depressive/aggressive episodes
 <sub><i>Sometimes I'll turn my public chat off, I may go on offline mode and sometimes even get on other non English-speaking servers. This is to protect my space.</sub></i>
 
 
-<sub><b>Kindly do not try to advance to befriend me. If we've talked and you ask, I most likely will say no unless I feel we click. Don't take it personally. I just don't make any friends. I'm content with how my social circle is. Either way I'm not stable, energetic enough to make and hold bonds between me and others. I'm c+h friendly though, I just don't like to talk a lot due to current personal issues.</b></sub>
+<sub><b>Kindly do not try to advance to befriend me if we've only interacted once. If we've talked once and you ask, I most likely will say no unless I feel we click. Don't take it personally. I just prefer more than one interaction before calling anyone a "friend". I'm c+h friendly though, I just don't like to talk a lot due to current personal issues.</b></sub>
 
 <sub><b>This does NOT mean you can't talk to me. As mentioned, I'm perfectly fine with c+h. I might be open for a chat. But I won't be your friend.</b></sub>
 </summary>
