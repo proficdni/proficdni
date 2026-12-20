@@ -1,6 +1,6 @@
-<p align="center">Only on pony.town will you be hidden over putting a lyric in your name, its such a non issue.. digging through my shit just to say that over a lyric is so FUCKING FUNNY. GOD FORBID I QUOTE PEAK SONG smile by ukuletea 🩶</p>
+<p align="center">Only on pony.town will you be hidden over putting a lyric in your name, its such a non issue.. digging through my shit just to say that over a lyric is so FUCKING FUNNY. GOD FORBID I QUOTE PEAK SONG smile by ukuletea 🩶 i was mid making mac n cheese too bro i cant even big back in peace now :( so saddening</p>
 <p align="center">
-  <img src="https://i.postimg.cc/HL8rj0L6/78C02E90-8DF0-4B57-98EA-0CD6156DE1C2.png">
+  <img src="https://i.postimg.cc/Cx7K1PY6/image.png">
 </p>
 
 <p align="center">
