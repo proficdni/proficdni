@@ -1,10 +1,5 @@
-<p align="center">Only on pony.town will you be hidden over putting a lyric in your name, its such a non issue.. digging through my shit just to say that over a lyric is so FUCKING FUNNY. GOD FORBID I QUOTE PEAK SONG smile by ukuletea 🩶 i was mid making mac n cheese too bro i cant even big back in peace now :( so saddening</p>
 <p align="center">
-  <img src="https://i.postimg.cc/Cx7K1PY6/image.png">
-</p>
-
-<p align="center">
-  <img src="https://i.postimg.cc/pX7xrwnp/7858B85E-DFC1-475E-B4DD-8128CF9C14F3.png">
+  <sub>im done being petty for tonight honk shooo moves on and blocks back.. you ponytown players are so pecuilar. (we in the same boat so its ok)</sub>
 </p>
 
 
