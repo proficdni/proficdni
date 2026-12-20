@@ -1,3 +1,13 @@
+<p align="center">Only on pony.town will you be hidden over putting a lyric in your name, its such a non issue.. digging through my shit just to say that over a lyric is so FUCKING FUNNY. GOD FORBID I QUOTE PEAK SONG smile by ukuletea 🩶</p>
+<p align="center">
+  <img src="https://i.postimg.cc/HL8rj0L6/78C02E90-8DF0-4B57-98EA-0CD6156DE1C2.png">
+</p>
+
+<p align="center">
+  <img src="https://i.postimg.cc/pX7xrwnp/7858B85E-DFC1-475E-B4DD-8128CF9C14F3.png">
+</p>
+
+
 <p align="center">
  🐾 <sub> <ins><b>Cj</b></ins>, <b>Jelly</b>, <b>Ghost</b> or Toby/Tobias.</sub> ☆
 </p>
