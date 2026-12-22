@@ -1,5 +1,5 @@
 <p align="center">
-  <sub>im done being petty for tonight honk shooo moves on and blocks back.. you ponytown players are so pecuilar. (we in the same boat so its ok)</sub>
+  <sub>im just some suicidal black death metal/suicidal black metal chud enjoyer. this genre is very dear to me.</sub>
 </p>
 
 
