@@ -1,5 +1,5 @@
 <p align="center">
-  <sub>im just some suicidal black death metal/suicidal black metal chud enjoyer. this genre is very dear to me.</sub>
+  <sub>i love hit roblox game adopt me please help</sub>
 </p>
 
 
